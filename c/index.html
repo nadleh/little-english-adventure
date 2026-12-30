@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4ead7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="영어 세상">
+<title>두 토끼의 영어 세상 · C 동그랗게 잠든 고양이</title>
+<link rel="stylesheet" href="../a/book.css">
+<link rel="stylesheet" href="../bc.css">
+</head>
+<body>
+<div class="book">
+  <header class="masthead">
+    <div class="identity"><span class="eyebrow">A LITTLE ENGLISH ADVENTURE</span><h1>두 토끼의 영어 세상 <span>· C편</span></h1></div>
+    <div class="top-controls"><button id="soundToggle" class="sound-toggle" type="button" aria-pressed="true">소리 켜짐</button></div>
+  </header>
+  <main id="spread" class="spread">
+    <section class="illustration" aria-label="그림책 장면">
+      <div id="artboard" class="artboard">
+        <img id="sceneImage" class="scene" alt="" width="1500" height="1049">
+        <div id="actors" class="actors"></div>
+        <div id="hotspots" class="hotspots"></div>
+        <div id="burst" class="burst" aria-hidden="true"></div>
+      </div>
+      <div class="folio"><span id="sceneNumber">01 / 06</span><span>동그랗게 잠든 고양이</span></div>
+    </section>
+    <aside class="wordpage" aria-label="영어 낱말">
+      <div><p id="chapterLabel" class="kicker"></p><h2 id="sceneTitle"></h2></div>
+      <div class="word-area">
+        <button id="wordButton" class="word-button" type="button" aria-label="영어 낱말 듣기"><span id="wordText" lang="en"></span></button>
+        <span id="meaning" class="meaning"></span>
+      </div>
+      <p id="instruction" class="instruction"></p>
+      <p id="audioStatus" class="audio-status" role="status" aria-live="polite"></p>
+      <div id="twinsState" class="twin-state" aria-live="polite"></div>
+    </aside>
+  </main>
+  <footer class="reading">
+    <div class="reading-copy">
+      <p class="reading-label">엄마 · 아빠가 읽어 주세요</p>
+      <p id="narration" class="narration"></p>
+      <p id="english" class="english" lang="en"></p>
+      <p id="question" class="question"></p>
+    </div>
+    <nav class="navigation" aria-label="동화책 넘기기">
+      <div id="pageDots" class="page-dots" aria-label="보호자용 페이지 선택"></div>
+      <div class="nav-buttons">
+        <button id="prev" type="button" class="secondary">이전</button>
+        <button id="next" type="button" class="primary">이어서</button>
+      </div>
+      <p class="nav-note">위 번호는 보호자용이에요. 언제든 넘겨도 괜찮아요. <a class="parent-shelf" href="../">보호자 책장</a></p>
+    </nav>
+  </footer>
+</div>
+<audio id="speechAudio" preload="auto"></audio>
+<script src="chapter.js"></script>
+<script src="../bc-engine.js"></script>
+</body>
+</html>
