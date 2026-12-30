@@ -1,0 +1,10 @@
+.walk-target,.dog-target{position:absolute;border:0;background:transparent;padding:0;pointer-events:auto;z-index:5;display:block;transform-origin:center bottom;transition:left .95s ease-in-out;filter:drop-shadow(1px 5px 4px #413b2d32);border-radius:12px}
+.walk-target{top:44%;width:19%;height:50%;display:grid;align-items:end}
+.walk-target img,.dog-target img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.walk-target.walking img{animation:gentle-walk .95s ease-in-out}
+@keyframes gentle-walk{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-3%) rotate(-2deg)}50%{transform:translateY(0) rotate(1deg)}75%{transform:translateY(-3%) rotate(-1deg)}}
+.dog-target{transform:translate(-50%,-50%);height:34%;z-index:8}
+.dog-target[hidden]{display:none}
+.dog-target.sniff img{animation:gentle-walk .95s ease-in-out}
+.ball-target.carry{transition:left .95s ease-in-out,top .95s ease-in-out;z-index:10}
+@media(prefers-reduced-motion:reduce){.walk-target,.dog-target,.ball-target.carry{transition:none!important}.walking img,.sniff img{animation:none!important}}

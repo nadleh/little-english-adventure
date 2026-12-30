@@ -9,3 +9,5 @@ Speech: original word files generated with FFmpeg's CMU Flite SLT voice, Look, A
 Educational principles: guided play and caregiver reading; https://www.naeyc.org/resources/position-statements/dap/contents . A chapter is not a complete curriculum. No score, mandatory mastery, or competitive task.
 
 Chapter B: 데굴데굴 파란 공 — 5 scenes, returning a lost ball to a hedgehog, borrowing it for the next adventure. Chapter C: 동그랗게 잠든 고양이 — 6 scenes, using the borrowed ball and resting before returning it. Additional original synthetic recordings: Ball, Bee (letter B), Roll, Stop, Cat, See (letter C), Sit, Sleep. Relative a/b/c assets are kept in place. The public site contains no collaboration conversation or personal learning data.
+
+Chapter D: 길을 아는 강아지 — 6 scenes, returning the borrowed ball with help from a puppy and discovering a clue for the next adventure. Additional original synthetic recordings: Dee (letter D), Dog, Walk, Help, Give. Caregiver-guided cooperative play and an optional silent clue.
